@@ -24,10 +24,13 @@
     "minecraft-26-4-pre-release-1",
     "block-friday-2026",
     "minecraft-26-4-pre-release-2",
-    "new-on-java-realms--frankenstein-s-map"
+    "new-on-java-realms--frankenstein-s-map",
+    "the-humblers-awaken-out-today",
+    "minecraft-26-4-pre-release-3",
+    "marketplace-content-december-2026"
   ],
   "versiones": {
     "release": "26.3",
-    "snapshot": "26.4-pre-2"
+    "snapshot": "26.4-pre-3"
   }
 }
