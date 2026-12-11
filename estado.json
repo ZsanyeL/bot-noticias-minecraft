@@ -38,10 +38,12 @@
     "minecraft--bedrock-edition-26-70-changelog",
     "play-deep-freeze",
     "a-decade-of-minecraft-education",
-    "mouse-mode-minecraft-nintendo-switch-2"
+    "mouse-mode-minecraft-nintendo-switch-2",
+    "minecraft-26-4-1-release-candidate-1",
+    "dreamworks-animations-shrek-dlc"
   ],
   "versiones": {
     "release": "26.4",
-    "snapshot": "26.4"
+    "snapshot": "26.4.1-rc-1"
   }
 }
