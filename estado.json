@@ -41,10 +41,12 @@
     "mouse-mode-minecraft-nintendo-switch-2",
     "minecraft-26-4-1-release-candidate-1",
     "dreamworks-animations-shrek-dlc",
-    "deep-freeze-realms"
+    "deep-freeze-realms",
+    "minecraft-26-4-1-release-candidate-2",
+    "let-s-play-seasons-realism-plus"
   ],
   "versiones": {
     "release": "26.4",
-    "snapshot": "26.4.1-rc-2"
+    "snapshot": "26.4.1-rc-3"
   }
 }
